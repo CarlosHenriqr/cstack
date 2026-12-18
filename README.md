@@ -23,10 +23,6 @@ Skills are written in English; each one answers in the language you ask in.
 
 | Skill | What it does |
 | --- | --- |
-| [`investigate-bug`](skills/investigate-bug/SKILL.md) | Investigates a bug to its root cause before proposing a fix |
-| [`review-code`](skills/review-code/SKILL.md) | Reviews a diff for bugs, security risk, and simplification |
-| [`study-concept`](skills/study-concept/SKILL.md) | Turns a technical concept into a short lesson with check questions |
-| [`plan-feature`](skills/plan-feature/SKILL.md) | Plans a feature in small, verifiable steps |
 | [`document-delivery`](skills/document-delivery/SKILL.md) | Documents a delivery: short PR description and full Jira card documentation, from evidence |
 
 ## Install
@@ -37,7 +33,7 @@ then instructions). For Claude Code, copy or symlink a skill folder into
 
 ```bash
 git clone https://github.com/CarlosHenriqr/my-skills.git
-cp -r my-skills/skills/investigate-bug ~/.claude/skills/
+cp -r my-skills/skills/document-delivery ~/.claude/skills/
 ```
 
 Install one or all — each works on its own.
