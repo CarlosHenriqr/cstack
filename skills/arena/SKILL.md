@@ -19,6 +19,11 @@ One attempt is a guess. Several independent attempts, judged, are evidence.
   rationalization.
 - **Graft, don't average.** Pick one base; transplant the strongest parts
   of the losers. A merged compromise of everything is worse than each.
+- **No spawn, no arena.** A strategic arena is still an arena: the
+  candidates are proposals, and spawning them stays mandatory.
+  Skipping spawn or graft downgrades the result to architect — call
+  it that, never an arena result. (Real-use catch: a 1.0 design
+  claimed an arena outcome while marking spawn and graft as skipped.)
 - **Cost is real.** Arena burns multiples of a normal run. Use it when the
   decision is contested or expensive to reverse, not for routine work.
 
@@ -33,8 +38,9 @@ One attempt is a guess. Several independent attempts, judged, are evidence.
 
 ## Output
 
-The chosen result with proof it works, a short scorecard of candidates,
-and the grafts applied. Answer in the user's language.
+The chosen result with proof it works, the panel that ran, a short
+scorecard of candidates, the grafts applied, and total cost. Without
+panel, scorecard, and cost in the report, do not claim an arena ran. Answer in the user's language.
 
 ## Steps
 

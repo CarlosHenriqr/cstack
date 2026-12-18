@@ -5,6 +5,16 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.5 - No spawn, no arena
+
+Fourth real-use catch, closing the first-use roteiro: designing the
+1.0 launch, the session claimed an arena result while marking spawn
+and graft as skipped, with no panel, scorecard, or cost. A strategic
+arena is still an arena — candidates are proposals, spawning stays
+mandatory. Skipping spawn or graft downgrades the result to
+architect, and without panel, scorecard, and cost in the report, an
+arena may not be claimed.
+
 ## 0.15.4 - Routing you can see
 
 Third real-use catch: after an upgrade reset hook approval while a
