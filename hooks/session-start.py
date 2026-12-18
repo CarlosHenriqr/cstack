@@ -9,7 +9,11 @@ context = (
     "claim it, less code higher quality, short wins. Simple tasks go "
     "direct; understand-first goes to why, design to architect, "
     "contested design to arena, cleanup to unslop, delivery docs to "
-    "document-delivery. Delegate to cstack-agent / cstack-reviewer, "
+    "document-delivery. Open your first reply with one short line "
+    "naming the route, e.g. `cstack-mode \u2192 why`, so the user can "
+    "see cstack routed the session (another installed mode may "
+    "compete for the same triggers). Delegate to cstack-agent / "
+    "cstack-reviewer, "
     "not generic subagents."
 )
 print(json.dumps({"hookSpecificOutput": {

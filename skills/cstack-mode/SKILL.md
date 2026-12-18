@@ -76,6 +76,10 @@ First, triage by complexity and size — the route depends on it:
 ## Loop
 
 1. **Classify** — what kind of task is this, and which playbook owns it?
+   Announce the route in one short line before investigating
+   (`cstack-mode → why`; a simple task is `cstack-mode → direct`), so
+   the user can see cstack routed the session — another installed mode
+   may compete for the same triggers, and silence reads as absence.
 2. **Investigate before acting** — read the neighboring code and the
    project's own instructions (README, AGENTS.md) before forming an opinion.
 3. **Smallest step that proves something** — compile, run, test.

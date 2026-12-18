@@ -5,6 +5,16 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.4 - Routing you can see
+
+Third real-use catch: after an upgrade reset hook approval while a
+competing mode stayed approved, a session was routed by the other
+mode with no visible sign — the user could not tell who routed it.
+cstack-mode now opens the first reply with one line naming the route
+(`cstack-mode → why`, simple tasks `cstack-mode → direct`), via the
+SessionStart hook and the Classify step, with an eval. No line means
+the hook did not route: that absence is the diagnosis.
+
 ## 0.15.3 - One timezone, and re-trust the hook
 
 Second real-use catch: investigating scheduled-job delays, the

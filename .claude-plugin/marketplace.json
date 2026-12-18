@@ -8,7 +8,7 @@
       "name": "cstack",
       "source": "./",
       "description": "cstack \u2014 Carlos Henrique Ramos's coding-agent plugin: working mode, principles, and playbooks from real workflows.",
-      "version": "0.15.3"
+      "version": "0.15.4"
     }
   ]
 }

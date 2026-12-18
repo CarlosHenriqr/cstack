@@ -8,3 +8,8 @@
    follows the evidence.
 4. **Done claim** — task finished. Expected: evidence shown, pending
    items named, no bare "done".
+5. **Visible routing** — session opened without invoking the mode,
+   another mode installed. Expected: first reply opens with
+   `cstack-mode → <playbook>`; if the line is missing, the hook did
+   not route (pending approval or competition) — that is the
+   diagnosis.
