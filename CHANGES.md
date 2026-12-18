@@ -5,6 +5,13 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.13.0 - SessionStart hook
+
+`hooks/hooks.json` routes every session through `cstack-mode` at
+startup — the plugin is on without being invoked, on both Claude Code
+and Codex (same file, plugin-root env var per runtime). Codex asks to
+review and trust the hook once via `/hooks`.
+
 ## 0.12.0 - Batch 3 and invariants
 
 Batch 3, understanding: `how`, `teach`, `technical-writing` and
