@@ -1,42 +1,65 @@
 ---
 name: setup-cstack
-description: Configure cstack for this machine — which model runs each role (feature, bug-fix, judgment, arena panel, mechanical) in cstack-models.md, and on Codex install the cstack-agent and cstack-reviewer custom agents as TOML. Use for "setup cstack", "configurar modelos", "modelos por tarefa", "instalar agentes".
+description: Configure cstack for this machine — which model runs each role and panel in cstack-models.md, validated against the models the runtime actually offers, and on Codex install the cstack-agent and cstack-reviewer custom agents as TOML. Use for "setup cstack", "configurar modelos", "modelos por tarefa", "instalar agentes".
 ---
 
 # Setup cstack
 
 Match the model to the job, on purpose, in one file the mode reads.
+Re-running updates it; the file is an override layer, not a requirement
+— a missing line falls back to inherit.
 
 ## Principles
 
-- **One file, plain lines.** `cstack-models.md` at the repo or home root,
-  one `role: model` per line. No schema to learn.
-- **Roles, not tasks.** feature, bug-fix, judgment, prose, arena,
-  mechanical, verification. Playbooks read their role's line.
-- **Inherit is a valid choice.** `inherit` runs the role on the session
-  model. A missing line means inherit.
-- **Effort rides along.** `model @level` (low/medium/high/xhigh) when the
-  runtime supports it; strip it where it does not.
-- **Never invent a model name.** Only write models the runtime actually
-  offers; if unsure, ask or leave inherit.
+- **Never invent a model name.** Only write models confirmed available
+  in this runtime. A config pointing at a model the user cannot use
+  breaks every delegation that reads it.
+- **Panels are lists.** Panel roles take comma-separated models, one
+  subagent per model — list length sets the count.
+- **Inherit is valid.** `inherit` runs the role on the session model;
+  effort rides along as `model @level` (low/medium/high/xhigh) where
+  the runtime supports it.
 
-## Workflow
+## Steps
 
-1. Detect the runtime and which models it can dispatch.
-2. Ask the user's preference per role only where they care; default the
-   rest (strong model for judgment/bug-fix, fast model for mechanical,
-   diverse panel for arena).
-3. Write `cstack-models.md`; show it back.
-4. Confirm `cstack-mode` will read it when delegating.
-5. On Codex, install the plugin's agents: generate
+1. **Detect available models** — enumerate what this runtime can
+   dispatch to subagents. If none can be detected, ask the user to
+   paste the models they have access to.
+2. **Load current state** — if `cstack-models.md` exists (repo root,
+   then home), its values are the current choices; otherwise start
+   from the defaults in `cstack-models.example.md`.
+3. **Map and confirm** — show every role with its current model,
+   marking any whose model is not in the detected set as needing a
+   choice. Ask accept-as-is or change specific roles, offering
+   detected models as options. Prefer structured choices over free
+   text.
+4. **Validate** — every model written must be in the detected set or
+   `inherit`. An unavailable choice stops the setup and asks again.
+5. **Write the file** — overwrite `cstack-models.md` whole, so
+   re-runs stay idempotent. One role per line:
+
+   ```
+   feature, refactoring: inherit
+   bug-fix: inherit @high
+   judgment, prose: inherit @high
+   mechanical, verification: inherit @low
+   why investigators: inherit
+   why synthesizer: inherit @high
+   how critics: inherit, inherit, inherit
+   arena runners: inherit, inherit, inherit
+   architect runners: inherit, inherit, inherit
+   interrogate reviewers: inherit, inherit, inherit
+   ```
+
+6. **Install agents (Codex)** — generate
    `~/.codex/agents/cstack_agent.toml` and
    `~/.codex/agents/cstack_reviewer.toml` from `agents/cstack-agent.md`
-   and `agents/cstack-reviewer.md` in the plugin (name, description,
-   and the markdown body as `developer_instructions`; model from the
-   matching role line, or omit to inherit). The markdown files are the
-   source of truth — regenerate, never hand-edit the TOML. Claude Code
-   loads `agents/*.md` from the plugin directly; nothing to install.
+   and `agents/cstack-reviewer.md` (name, description, markdown body
+   as `developer_instructions`; model from the matching role line, or
+   omit to inherit). Markdown is the source of truth — regenerate,
+   never hand-edit the TOML. Claude Code loads `agents/*.md` from the
+   plugin directly; nothing to install.
+7. **Confirm** — show the file, say it applies to new sessions, and
+   that re-running this skill updates it.
 
-## Output
-
-The file contents and where it was written. Answer in the user's language.
+Answer in the language the user asked in.

@@ -5,6 +5,15 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.0 - Setup, refined
+
+`setup-cstack` reaches the original's standard: per-playbook panel
+roles (why investigators, how critics, arena/architect runners,
+interrogate reviewers — list length sets subagent count), hard
+validation against detected models, current-state table with
+needs-a-choice marks, idempotent whole-file rewrite.
+`cstack-models.example.md` carries the new shape.
+
 ## 0.14.0 - Merge conflicts and TypeScript rules
 
 `fix-merge-conflicts` closes the PR cycle's obvious hole: resolve by

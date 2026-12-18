@@ -118,8 +118,10 @@ Rules that fire inside any task, whichever playbook owns it:
 - When delegating to subagents, read `cstack-models.md` (repo root, then
   home) if it exists: each playbook's role line names the model and
   optional effort. Missing file or line means inherit the session model.
-- Roles: feature, bug-fix, judgment, prose, mechanical, verification,
-  arena (a panel list). `setup-cstack` writes the file.
+- Roles: feature, refactoring, bug-fix, judgment, prose, mechanical,
+  verification, plus panels (why investigators, how critics, arena
+  runners, architect runners, interrogate reviewers — lists, one
+  subagent per model). `setup-cstack` writes and validates the file.
 - You own every subagent's work: review the diff, run the proof, write
   your own summary. A second opinion is the same brief on another model.
 - Delegate to the plugin's own agents, not generic subagents:
