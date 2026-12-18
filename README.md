@@ -26,6 +26,7 @@ JavaScript/TypeScript, estudando agentes de IA, skills e plugins.
 | [`revisar-codigo`](skills/revisar-codigo/SKILL.md) | Revisa um diff procurando bug, risco e simplificação |
 | [`estudar-conceito`](skills/estudar-conceito/SKILL.md) | Transforma um conceito técnico em aula curta com perguntas |
 | [`planejar-feature`](skills/planejar-feature/SKILL.md) | Planeja uma feature em passos pequenos e verificáveis |
+| [`documentar-entrega`](skills/documentar-entrega/SKILL.md) | Documenta uma entrega: descrição curta de PR e documentação completa de card do Jira, a partir de evidências |
 
 ## Como usar
 
