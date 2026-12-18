@@ -5,6 +5,15 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.6 - The 1.0 contract
+
+The 1.0 criterion is accepted and written down in
+docs/release-1.0.md: a reliability promise over install, configure,
+route, delegate, and upgrade on Codex and Claude Code, catalog frozen
+during the RC, single-skill dependency behavior defined, a public
+gate before the independent pilot, and a verification matrix whose
+rows close only with observed evidence. No behavior change.
+
 ## 0.15.5 - No spawn, no arena
 
 Fourth real-use catch, closing the first-use roteiro: designing the

@@ -104,6 +104,13 @@ After upgrading on Codex, re-trust the SessionStart hook via `/hooks`
 — plugin contents changed, so the previous approval no longer applies
 and sessions are not routed until you approve again.
 
+## Toward 1.0
+
+The 1.0 is a reliability promise — install, configure, route,
+delegate, upgrade, verified on both hosts — not a skill count. The
+contract and verification matrix live in
+[docs/release-1.0.md](docs/release-1.0.md).
+
 ## How this repo evolves
 
 A new skill only lands after I have run the workflow by hand a few times.
