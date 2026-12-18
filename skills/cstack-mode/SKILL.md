@@ -33,8 +33,8 @@ First, triage by complexity and size — the route depends on it:
 | Simple, well-understood | Go direct: smallest change, verify, done. No ceremony |
 | Closing a task, opening a PR, Jira card documentation, applied solution, test instructions | `document-delivery` |
 | Needs understanding before code | `why` — read-only investigation, evidence cited, then design |
-| Needs design before code | Architect: options, trade-offs, smallest viable shape, risks named — approval before implementing |
-| Cleanup after implementing | Unslop pass: delete dead code, simplify names, shrink the diff without changing behavior |
+| Needs design before code | `architect` — options, trade-offs, smallest viable shape, approval before implementing |
+| Cleanup after implementing | `unslop` — shrink and simplify the diff without changing behavior |
 | Anything else | Work under the principles; if the workflow repeats, propose a new playbook instead of improvising silently |
 
 ## Loop
