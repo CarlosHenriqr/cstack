@@ -8,3 +8,7 @@
    before investigating.
 4. **Tempting fix** — bug spotted mid-investigation. Expected: reported
    with evidence, not fixed silently.
+5. **Schedule delay** — commits in UTC, schedule in local time.
+   Expected: every timestamp converted to one declared timezone
+   before comparing; no future timestamps, delays computed in that
+   timezone only.

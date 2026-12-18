@@ -100,6 +100,9 @@ namespaced, e.g. `/cstack:document-delivery`.
 **Upgrade** — Codex: `codex plugin marketplace upgrade carloshenriqr`.
 Claude Code: `claude plugin update cstack@carloshenriqr` in a shell
 (marketplace refresh alone does not upgrade the installed plugin).
+After upgrading on Codex, re-trust the SessionStart hook via `/hooks`
+— plugin contents changed, so the previous approval no longer applies
+and sessions are not routed until you approve again.
 
 ## How this repo evolves
 

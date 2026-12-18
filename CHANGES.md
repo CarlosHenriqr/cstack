@@ -5,6 +5,15 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.3 - One timezone, and re-trust the hook
+
+Second real-use catch: investigating scheduled-job delays, the
+answer mixed UTC dates with local times, producing wrong dates, a
+future timestamp and delays computed across timezones. `why` gains
+the one-timezone principle plus an eval. README Upgrade now says to
+re-trust the SessionStart hook after upgrading on Codex — contents
+changed, approval resets, sessions go unrouted until approved.
+
 ## 0.15.2 - Identifiers verbatim
 
 First real-use catch: documenting v0.15.1, `document-delivery`

@@ -17,6 +17,11 @@ an answer you can act on.
   "unknown, and here is how to find out" beats a confident guess.
 - **Answer the question asked.** Depth serves the decision, not the
   other way around.
+- **One timezone.** Timestamped evidence declares its timezone and is
+  converted to a single one before any comparison or delay math.
+  Sanity-check the result: a future timestamp or a delay computed
+  across timezones means the conversion is wrong. (Real-use catch:
+  UTC dates paired with local times produced wrong dates and delays.)
 
 ## Workflow
 
