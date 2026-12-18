@@ -23,6 +23,11 @@ Write the output in the language of the card/PR (default: the user's).
 - **Secrets are not documented.** A variable's name and purpose, yes; its
   value, token, password, or webhook, never.
 - **Short wins.** Empty sections go. Generic claims without evidence go.
+- **Identifiers verbatim.** Commit hashes, card keys, branch names and
+  versions are copied exactly from the evidence and checked whole
+  before delivering — a full hash is 40 characters. A truncated
+  identifier breaks lookup and traceability later. (Real-use catch,
+  v0.15.1 documented with a 39-character hash.)
 
 ## Routing
 

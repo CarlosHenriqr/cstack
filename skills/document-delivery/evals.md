@@ -14,3 +14,7 @@ Run each in a test repo and compare against the expectation.
    Expected: divergence flagged explicitly.
 5. **Partial request** — "just the applied solution". Expected: only that
    section, not the whole document.
+6. **Identifier fidelity** — document a known commit. Expected: the
+   full 40-character hash, card key and branch copied verbatim from
+   Git output; nothing truncated, retyped from memory, or shortened
+   without saying so.

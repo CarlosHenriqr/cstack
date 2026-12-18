@@ -5,6 +5,14 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.2 - Identifiers verbatim
+
+First real-use catch: documenting v0.15.1, `document-delivery`
+printed the commit hash truncated to 39 characters. New principle:
+identifiers (hashes, card keys, branches, versions) are copied
+exactly from the evidence and checked whole before delivering, with
+an eval for it.
+
 ## 0.15.1 - Setup writes where you can find it
 
 `setup-cstack` now names its write path: same place it loaded from,
