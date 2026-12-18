@@ -5,6 +5,16 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.14.0 - Merge conflicts and TypeScript rules
+
+`fix-merge-conflicts` closes the PR cycle's obvious hole: resolve by
+intent, never blind `--ours`/`--theirs`, prove with tests.
+`typescript-best-practices` is the short enforced list (no silent
+`any`, errors at the boundary, domain modeling), adapted to real
+workflow — new rules enter from real problems. Twenty-five skills.
+`reflect` and `automate-me` deliberately deferred until real-use
+sessions give them material.
+
 ## 0.13.0 - SessionStart hook
 
 `hooks/hooks.json` routes every session through `cstack-mode` at
