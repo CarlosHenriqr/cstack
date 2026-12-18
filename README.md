@@ -25,6 +25,7 @@ Skills are written in English; each one answers in the language you ask in.
 | Skill | What it does |
 | --- | --- |
 | [`cstack-mode`](skills/cstack-mode/SKILL.md) | The entry point: classifies the task, routes it to the right playbook, applies the principles |
+| [`why`](skills/why/SKILL.md) | Understand before touching: read-only investigation of why something exists and how it works, with evidence |
 | [`document-delivery`](skills/document-delivery/SKILL.md) | Documents a delivery: short PR description and full Jira card documentation, from evidence |
 
 ## Install
