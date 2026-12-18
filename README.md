@@ -92,6 +92,20 @@ Skills then appear namespaced, e.g. `/cstack:document-delivery`.
 A new skill only lands after I have run the workflow by hand a few times.
 When a skill fails, I fix the skill, not just the result.
 
+## Agents
+
+Delegates that carry the mode with them, so principles survive
+delegation:
+
+| Agent | Role |
+| --- | --- |
+| [`cstack-agent`](agents/cstack-agent.md) | Default delegate for code-writing and helper slices; reads cstack-mode before working |
+| [`cstack-reviewer`](agents/cstack-reviewer.md) | Independent, read-only eyes for interrogate and PR review |
+
+Claude Code loads them from the plugin. On Codex, run
+`$cstack:setup-cstack` once — it generates the TOML custom agents in
+`~/.codex/agents/` from these files.
+
 ## Inspired by
 
 Architecture and some principles inspired by

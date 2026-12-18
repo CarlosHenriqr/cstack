@@ -5,6 +5,15 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.10.0 - Agents
+
+`agents/` joins the plugin: `cstack-agent`, the default delegate that
+reads `cstack-mode` before working so principles survive delegation,
+and `cstack-reviewer`, read-only independent eyes for `interrogate`
+and PR review. Claude Code loads them from the plugin; on Codex,
+`setup-cstack` generates the TOML custom agents in `~/.codex/agents/`
+from the markdown source. `cstack-mode` delegation now names them.
+
 ## 0.9.1 - Changelog
 
 `CHANGES.md` added, backfilled from 0.1.0. Every release from now on

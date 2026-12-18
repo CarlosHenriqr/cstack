@@ -1,6 +1,6 @@
 ---
 name: setup-cstack
-description: Configure which model runs each cstack role (feature, bug-fix, judgment, arena panel, mechanical). Detects available models in the current runtime and writes cstack-models.md. Use for "setup cstack", "configurar modelos", "modelos por tarefa".
+description: Configure cstack for this machine — which model runs each role (feature, bug-fix, judgment, arena panel, mechanical) in cstack-models.md, and on Codex install the cstack-agent and cstack-reviewer custom agents as TOML. Use for "setup cstack", "configurar modelos", "modelos por tarefa", "instalar agentes".
 ---
 
 # Setup cstack
@@ -28,6 +28,14 @@ Match the model to the job, on purpose, in one file the mode reads.
    diverse panel for arena).
 3. Write `cstack-models.md`; show it back.
 4. Confirm `cstack-mode` will read it when delegating.
+5. On Codex, install the plugin's agents: generate
+   `~/.codex/agents/cstack_agent.toml` and
+   `~/.codex/agents/cstack_reviewer.toml` from `agents/cstack-agent.md`
+   and `agents/cstack-reviewer.md` in the plugin (name, description,
+   and the markdown body as `developer_instructions`; model from the
+   matching role line, or omit to inherit). The markdown files are the
+   source of truth — regenerate, never hand-edit the TOML. Claude Code
+   loads `agents/*.md` from the plugin directly; nothing to install.
 
 ## Output
 

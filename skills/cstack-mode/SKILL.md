@@ -99,5 +99,12 @@ Rules that fire inside any task, whichever playbook owns it:
   arena (a panel list). `setup-cstack` writes the file.
 - You own every subagent's work: review the diff, run the proof, write
   your own summary. A second opinion is the same brief on another model.
+- Delegate to the plugin's own agents, not generic subagents:
+  `cstack-agent` for code-writing and helper slices, `cstack-reviewer`
+  for independent review (interrogate, PR review). They read this mode
+  before working, so principles survive delegation. On Codex, where
+  custom agents are TOML files, `setup-cstack` installs them; if they
+  are missing, fall back to a generic subagent and put the principles
+  in the brief.
 - Fresh subagents by default; reuse one only when its state is costly to
   move and it did not write the change under review.
