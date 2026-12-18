@@ -32,6 +32,10 @@ Skills are written in English; each one answers in the language you ask in.
 | [`feature`](skills/feature/SKILL.md) | Build end to end in verifiable slices |
 | [`refactoring`](skills/refactoring/SKILL.md) | Restructure with behavior pinned by tests |
 | [`shipping`](skills/shipping/SKILL.md) | Land, deploy, verify in production |
+| [`blast-radius`](skills/blast-radius/SKILL.md) | What a change can break beyond the diff |
+| [`tdd`](skills/tdd/SKILL.md) | Red-green-refactor where it pays |
+| [`interrogate`](skills/interrogate/SKILL.md) | Adversarial review, premise first |
+| [`figure-it-out`](skills/figure-it-out/SKILL.md) | Auditable playbook when none fits |
 | [`architect`](skills/architect/SKILL.md) | Design before coding: smallest viable shape, options with trade-offs, approval before implementing |
 | [`unslop`](skills/unslop/SKILL.md) | Cleanup pass: shrink and simplify a diff without changing behavior |
 | [`document-delivery`](skills/document-delivery/SKILL.md) | Documents a delivery: short PR description and full Jira card documentation, from evidence |

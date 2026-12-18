@@ -32,6 +32,10 @@ First, triage by complexity and size — the route depends on it:
 | --- | --- |
 | Simple, well-understood | Go direct: smallest change, verify, done. No ceremony |
 | Land and deploy finished work | `shipping` |
+| Large or multi-part, no playbook fits | `figure-it-out` |
+| Adversarial review, blind spots | `interrogate` |
+| Test first / regression test | `tdd` |
+| What could this break elsewhere | `blast-radius` |
 | Restructure without behavior change | `refactoring` |
 | New functionality end to end | `feature` |
 | Something is broken | `bug-fix` |
