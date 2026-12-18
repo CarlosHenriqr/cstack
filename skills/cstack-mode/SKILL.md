@@ -65,6 +65,10 @@ First, triage by complexity and size — the route depends on it:
 | Contested design, several approaches worth trying | `arena` |
 | Needs design before code | `architect` — options, trade-offs, smallest viable shape, approval before implementing |
 | Cleanup after implementing | `unslop` — shrink and simplify the diff without changing behavior |
+| How does this flow work, como funciona esse fluxo | `how` |
+| Teach me, me ensina, studying a concept | `teach` |
+| Docs, README, RFC writing | `technical-writing` |
+| What did I get done, resumo da semana | `what-did-i-get-done` |
 | Anything else | Work under the principles; if the workflow repeats, propose a new playbook instead of improvising silently |
 
 ## Loop

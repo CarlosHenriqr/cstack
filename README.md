@@ -36,6 +36,10 @@ Skills are written in English; each one answers in the language you ask in.
 | [`tdd`](skills/tdd/SKILL.md) | Red-green-refactor where it pays |
 | [`interrogate`](skills/interrogate/SKILL.md) | Adversarial review, premise first |
 | [`figure-it-out`](skills/figure-it-out/SKILL.md) | Auditable playbook when none fits |
+| [`how`](skills/how/SKILL.md) | Trace a flow end to end, evidence cited |
+| [`teach`](skills/teach/SKILL.md) | Teach a concept until it sticks |
+| [`technical-writing`](skills/technical-writing/SKILL.md) | Docs and READMEs that get read |
+| [`what-did-i-get-done`](skills/what-did-i-get-done/SKILL.md) | Period summary from evidence, by outcome |
 | [`architect`](skills/architect/SKILL.md) | Design before coding: smallest viable shape, options with trade-offs, approval before implementing |
 | [`unslop`](skills/unslop/SKILL.md) | Cleanup pass: shrink and simplify a diff without changing behavior |
 | [`document-delivery`](skills/document-delivery/SKILL.md) | Documents a delivery: short PR description and full Jira card documentation, from evidence |

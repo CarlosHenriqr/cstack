@@ -5,6 +5,14 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.12.0 - Batch 3 and invariants
+
+Batch 3, understanding: `how`, `teach`, `technical-writing` and
+`what-did-i-get-done`, routed with evals — twenty-three skills.
+`tools/check-invariants.py` validates frontmatter, mode routing,
+README coverage, manifest versions and the CHANGES entry before a
+release; it would have caught the v0.6.0 silent-edit bug.
+
 ## 0.11.0 - Principle leaves
 
 The twelve principles split from one `principles.md` into leaves under
