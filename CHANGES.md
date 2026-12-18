@@ -1,0 +1,83 @@
+# CHANGES
+
+Release changelog, one `## <version> - <title>` entry per release,
+newest first. Every version bump adds its entry here in the same commit:
+what changed, in behavior terms, and why. Entries describe what a user
+of the plugin would notice, not the commit list.
+
+## 0.9.1 - Changelog
+
+`CHANGES.md` added, backfilled from 0.1.0. Every release from now on
+documents itself here in the same commit that bumps the version.
+
+## 0.9.0 - Batch 2: quality and risk
+
+`blast-radius`, `tdd`, `interrogate` and `figure-it-out` join the
+library, each with numbered Steps and evals, routed from `cstack-mode`.
+Nineteen skills total.
+
+## 0.8.0 - Stepped playbooks
+
+`why`, `architect`, `arena`, `babysit` and `fix-ci` gain numbered Steps;
+`cstack-mode` gains playbook discipline (copy steps into the todolist,
+skipped steps stay with `skip: <reason>`). New task-type playbooks:
+`bug-fix`, `feature`, `refactoring`, `shipping`. Fifteen skills.
+
+## 0.7.0 - Arena and per-role models
+
+`arena` runs independent parallel candidates on one brief, judges them
+against criteria set before the run, grafts the best parts of the
+losers. `setup-cstack` writes `cstack-models.md` (model and effort per
+role: feature, bug-fix, judgment, prose, mechanical, verification,
+arena panel); `cstack-mode` reads it when delegating. Eleven skills.
+
+## 0.6.1 - PR-cycle routing fix
+
+The 0.6.0 publish silently missed the `cstack-mode` routing rows and
+README entries for the four new skills, so the orchestrator would not
+call them. Routes and table fixed and verified in the repo.
+
+## 0.6.0 - Batch 1: PR cycle
+
+`babysit`, `fix-ci`, `get-pr-comments` and `make-pr-easy-to-review`,
+own versions with evals. Six principles absorbed from pstack with
+credit; README gains an "Inspired by" section. Nine skills.
+
+## 0.5.0 - Orchestrator triggers
+
+`cstack-mode` gains in-task triggers: restate goal first, prototype
+resolvable forks, unslop before commit, measured numbers state limits,
+mid-task defects get artifacts by severity, irreversible writes pause,
+"no" is an acceptable answer.
+
+## 0.4.0 - Architect and unslop
+
+Design-before-code and post-implementation cleanup playbooks, with
+evals. Five skills: `cstack-mode`, `why`, `architect`, `unslop`,
+`document-delivery`.
+
+## 0.3.0 - Why
+
+Read-only, evidence-cited investigation playbook: fact, inference and
+unknown separated, next step named.
+
+## 0.2.1 - Complexity triage
+
+`cstack-mode` routing by task complexity and size: simple goes direct,
+understand-first routes to `why`, design to `architect`, cleanup to
+`unslop`, delivery to `document-delivery`.
+
+## 0.2.0 - cstack skeleton
+
+Plugin renamed from `my-skills` to `cstack`. `cstack-mode` entry skill
+with named principles, routing and evals; `document-delivery` as the
+first playbook. Repo still named `my-skills`.
+
+## 0.1.0 - Plugin packaging
+
+Repo packaged as an installable plugin for Codex
+(`.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json`) and
+Claude Code (`.claude-plugin/`), marketplace `carloshenriqr`. Content
+translated to English with Portuguese trigger phrases kept; only
+Carlos's own `document-delivery` skill, refined from his
+`jira-documentation`.
