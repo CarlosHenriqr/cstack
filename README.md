@@ -52,6 +52,13 @@ mkdir -p ~/.claude/skills
 cp -r my-skills/skills/document-delivery ~/.claude/skills/
 ```
 
+**Codex plugin** — install the whole repo as one plugin:
+
+```bash
+codex plugin marketplace add CarlosHenriqr/my-skills
+codex plugin add my-skills@carloshenriqr
+```
+
 **Claude Code plugin** — install the whole repo as one plugin:
 
 ```
