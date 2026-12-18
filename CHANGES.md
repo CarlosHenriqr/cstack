@@ -5,6 +5,14 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.1 - Setup writes where you can find it
+
+`setup-cstack` now names its write path: same place it loaded from,
+`~/cstack-models.md` on a fresh setup, repo root as per-project
+override — never the plugin's own repo. README Install gains First
+run (trust the hook, run setup once) and Upgrade instructions for
+both agents.
+
 ## 0.15.0 - Setup, refined
 
 `setup-cstack` reaches the original's standard: per-playbook panel

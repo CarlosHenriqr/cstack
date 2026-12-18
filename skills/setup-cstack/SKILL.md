@@ -25,8 +25,8 @@ Re-running updates it; the file is an override layer, not a requirement
 1. **Detect available models** — enumerate what this runtime can
    dispatch to subagents. If none can be detected, ask the user to
    paste the models they have access to.
-2. **Load current state** — if `cstack-models.md` exists (repo root,
-   then home), its values are the current choices; otherwise start
+2. **Load current state** — if `cstack-models.md` exists (repo root — the repo you are
+   working in, not the plugin's own repo — then home), its values are the current choices; otherwise start
    from the defaults in `cstack-models.example.md`.
 3. **Map and confirm** — show every role with its current model,
    marking any whose model is not in the detected set as needing a
@@ -35,8 +35,10 @@ Re-running updates it; the file is an override layer, not a requirement
    text.
 4. **Validate** — every model written must be in the detected set or
    `inherit`. An unavailable choice stops the setup and asks again.
-5. **Write the file** — overwrite `cstack-models.md` whole, so
-   re-runs stay idempotent. One role per line:
+5. **Write the file** — to the same place step 2 loaded it from; on
+   a fresh setup, to `~/cstack-models.md` (per-machine; a
+   `cstack-models.md` in a repo root overrides it for that repo).
+   Overwrite whole, so re-runs stay idempotent. One role per line:
 
    ```
    feature, refactoring: inherit

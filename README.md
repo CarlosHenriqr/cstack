@@ -91,7 +91,15 @@ codex plugin add cstack@carloshenriqr
 /plugin install cstack@carloshenriqr
 ```
 
-Skills then appear namespaced, e.g. `/cstack:document-delivery`.
+**First run** — open a new session. On Codex, review and trust the
+SessionStart hook once via `/hooks` (it routes every session through
+`cstack-mode`). Then run `$cstack:setup-cstack` once to pick models
+per role and, on Codex, install the custom agents. Skills then appear
+namespaced, e.g. `/cstack:document-delivery`.
+
+**Upgrade** — Codex: `codex plugin marketplace upgrade carloshenriqr`.
+Claude Code: `claude plugin update cstack@carloshenriqr` in a shell
+(marketplace refresh alone does not upgrade the installed plugin).
 
 ## How this repo evolves
 
