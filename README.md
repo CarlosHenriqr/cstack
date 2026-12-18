@@ -29,6 +29,10 @@ Skills are written in English; each one answers in the language you ask in.
 | [`architect`](skills/architect/SKILL.md) | Design before coding: smallest viable shape, options with trade-offs, approval before implementing |
 | [`unslop`](skills/unslop/SKILL.md) | Cleanup pass: shrink and simplify a diff without changing behavior |
 | [`document-delivery`](skills/document-delivery/SKILL.md) | Documents a delivery: short PR description and full Jira card documentation, from evidence |
+| [`babysit`](skills/babysit/SKILL.md) | Drive an open PR to mergeable: fix CI, handle straightforward comments, escalate judgment calls |
+| [`fix-ci`](skills/fix-ci/SKILL.md) | Fix failing PR checks from the logs, reproduced locally, smallest focused fix |
+| [`get-pr-comments`](skills/get-pr-comments/SKILL.md) | Summarize review comments grouped by action: blocking, question, nit, resolved |
+| [`make-pr-easy-to-review`](skills/make-pr-easy-to-review/SKILL.md) | Prepare a PR for review without changing behavior: clean history, reviewer guidance |
 
 ## Install
 
@@ -77,3 +81,10 @@ Skills then appear namespaced, e.g. `/cstack:document-delivery`.
 
 A new skill only lands after I have run the workflow by hand a few times.
 When a skill fails, I fix the skill, not just the result.
+
+## Inspired by
+
+Architecture and some principles inspired by
+[pstack](https://github.com/poteto/plugins) by Lauren Tan (poteto), via the
+[pstack-claude](https://github.com/michael-denyer/pstack-claude) port.
+Playbooks here are written from my own workflows.

@@ -32,6 +32,10 @@ First, triage by complexity and size — the route depends on it:
 | --- | --- |
 | Simple, well-understood | Go direct: smallest change, verify, done. No ceremony |
 | Closing a task, opening a PR, Jira card documentation, applied solution, test instructions | `document-delivery` |
+| PR open, drive it to mergeable | `babysit` |
+| CI red, failing check, pipeline vermelho | `fix-ci` |
+| What did reviewers say, comentários do PR | `get-pr-comments` |
+| Prepare a PR for review, prepara o PR | `make-pr-easy-to-review` |
 | Needs understanding before code | `why` — read-only investigation, evidence cited, then design |
 | Needs design before code | `architect` — options, trade-offs, smallest viable shape, approval before implementing |
 | Cleanup after implementing | `unslop` — shrink and simplify the diff without changing behavior |
