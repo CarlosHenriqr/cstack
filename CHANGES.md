@@ -5,6 +5,13 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.11.0 - Principle leaves
+
+The twelve principles split from one `principles.md` into leaves under
+`skills/cstack-mode/references/principles/`, indexed in the mode with
+when each applies. Read on demand, only the leaf that applies; when a
+principle changes a choice, cite it and the choice it changed.
+
 ## 0.10.0 - Agents
 
 `agents/` joins the plugin: `cstack-agent`, the default delegate that

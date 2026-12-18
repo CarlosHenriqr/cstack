@@ -22,7 +22,24 @@ principles — in that order.
 - **Only real workflows.** A playbook exists because it is used, not
   because it looks complete.
 
-Details and examples: `references/principles.md`.
+Each principle is a leaf in `references/principles/`, read on demand —
+only the one that applies, only when it applies. When a principle
+changes a choice, cite it and the choice it changed.
+
+| Leaf | Applies when |
+| --- | --- |
+| `evidence-before-prose` | Card, PR, or doc disagrees with code, diff, or logs |
+| `prove-it-dont-claim-it` | About to report done, fixed, or passing |
+| `less-code-higher-quality` | Choosing between a bigger and a smaller change |
+| `errors-become-rules` | Same failure, correction, or review comment appears twice |
+| `short-wins` | Writing a skill, PR description, card doc, or answer |
+| `only-real-workflows` | Tempted to add a playbook, skill, or automation |
+| `fix-root-causes` | A symptom fix is within reach (absorbed from pstack, with credit) |
+| `subtract-before-you-add` | Starting a feature or refactor on a heavy base (absorbed from pstack, with credit) |
+| `sequence-verifiable-units` | Work spans several steps (absorbed from pstack, with credit) |
+| `test-behavior-not-implementation` | Writing or reviewing tests (absorbed from pstack, with credit) |
+| `encode-lessons-in-structure` | A rule lives only in prose or memory (absorbed from pstack, with credit) |
+| `boundary-discipline` | Adding validation, guards, or types (absorbed from pstack, with credit) |
 
 ## Routing
 
