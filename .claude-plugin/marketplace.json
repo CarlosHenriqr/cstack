@@ -1,0 +1,14 @@
+{
+  "name": "carloshenriqr",
+  "owner": {
+    "name": "Carlos Henrique Ramos"
+  },
+  "plugins": [
+    {
+      "name": "my-skills",
+      "source": "./",
+      "description": "Personal coding-agent skills by Carlos Henrique Ramos, from workflows he actually uses. Written in English, answers in your language.",
+      "version": "0.1.0"
+    }
+  ]
+}

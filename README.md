@@ -52,6 +52,15 @@ mkdir -p ~/.claude/skills
 cp -r my-skills/skills/document-delivery ~/.claude/skills/
 ```
 
+**Claude Code plugin** — install the whole repo as one plugin:
+
+```
+/plugin marketplace add CarlosHenriqr/my-skills
+/plugin install my-skills@carloshenriqr
+```
+
+Skills then appear namespaced, e.g. `/my-skills:document-delivery`.
+
 ## How this repo evolves
 
 A new skill only lands after I have run the workflow by hand a few times.

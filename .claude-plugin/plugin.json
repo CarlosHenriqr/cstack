@@ -1,0 +1,11 @@
+{
+  "name": "my-skills",
+  "version": "0.1.0",
+  "description": "Personal coding-agent skills by Carlos Henrique Ramos, from workflows he actually uses. Written in English, answers in your language.",
+  "author": {
+    "name": "Carlos Henrique Ramos"
+  },
+  "homepage": "https://github.com/CarlosHenriqr/my-skills",
+  "repository": "https://github.com/CarlosHenriqr/my-skills",
+  "keywords": ["agent-skills", "codex", "claude-code", "ai-agents", "skills"]
+}
