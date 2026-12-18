@@ -35,3 +35,16 @@ One attempt is a guess. Several independent attempts, judged, are evidence.
 
 The chosen result with proof it works, a short scorecard of candidates,
 and the grafts applied. Answer in the user's language.
+
+## Steps
+
+Copy these into the todolist before starting. A step you skip stays in
+the list with `skip: <reason>`.
+
+1. Write the brief once: goal, constraints, done and judging criteria.
+2. Pick the panel from `cstack-models.md`; vary model or angle per seat.
+3. Spawn candidates in parallel, isolated; same brief, no cross-talk.
+4. Collect each candidate's proof: tests, reproduction, diff stats.
+5. Judge against the criteria set in step 1; pick the base, say why.
+6. Graft the strongest parts of the others; re-verify the combination.
+7. Report winner, grafts, rejections with reasons, and total cost.

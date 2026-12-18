@@ -31,3 +31,16 @@ A PR left alone rots. Drive it to mergeable, escalate only real decisions.
 
 Current state in a few lines: checks, comments, conflicts, approvals,
 and the single next action with its owner. Answer in the user's language.
+
+## Steps
+
+Copy these into the todolist before starting. A step you skip stays in
+the list with `skip: <reason>`.
+
+1. Snapshot: checks, reviews, conflicts, approvals, branch freshness.
+2. Fix red CI via `fix-ci`; summarize comments via `get-pr-comments`.
+3. Apply straightforward comment fixes; draft replies for judgment calls.
+4. Update the branch when behind or conflicted; re-run checks.
+5. Re-snapshot. Loop until mergeable or blocked on a human decision.
+6. Report state and the single next action with its owner. Merge only
+   with the user's word.

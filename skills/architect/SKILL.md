@@ -43,3 +43,17 @@ steps with done criteria, risks, out of scope. Short enough to read in
 five minutes; if it needs more, the design is too big.
 
 Answer in the language the user asked in.
+
+## Steps
+
+Copy these into the todolist before starting. A step you skip stays in
+the list with `skip: <reason>`.
+
+1. State the outcome in one sentence; list hard constraints.
+2. Run `why` first if current behavior is unclear. Do not design on fog.
+3. Sketch two or three shapes: data shape first, then module boundaries.
+4. For each shape: cost now, cost later, what it makes hard.
+5. Recommend one, tied to the constraints. Say what would change the call.
+6. Slice into ordered, verifiable steps with done criteria per step.
+7. Name risks and how each is detected early. List out-of-scope items.
+8. Stop for approval before implementing.

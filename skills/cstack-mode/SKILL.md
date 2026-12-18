@@ -31,6 +31,10 @@ First, triage by complexity and size — the route depends on it:
 | Task | Route |
 | --- | --- |
 | Simple, well-understood | Go direct: smallest change, verify, done. No ceremony |
+| Land and deploy finished work | `shipping` |
+| Restructure without behavior change | `refactoring` |
+| New functionality end to end | `feature` |
+| Something is broken | `bug-fix` |
 | Closing a task, opening a PR, Jira card documentation, applied solution, test instructions | `document-delivery` |
 | PR open, drive it to mergeable | `babysit` |
 | CI red, failing check, pipeline vermelho | `fix-ci` |
@@ -53,6 +57,12 @@ First, triage by complexity and size — the route depends on it:
    repeated failure turned into a rule.
 
 Answer in the language the user asked in.
+
+## Playbook discipline
+
+When a playbook has numbered Steps, copy them into the session todolist
+before starting. A step you choose not to do stays in the list with
+`skip: <reason>`. The list is the audit trail of the run.
 
 ## Triggers
 

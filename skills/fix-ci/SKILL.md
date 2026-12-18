@@ -35,3 +35,15 @@ Red CI is a symptom. Fix the cause, not the check.
 Which check failed and why, the fix in one or two lines, local proof, and
 the new check status. If blocked (secrets, infra, permissions), say exactly
 what is missing. Answer in the user's language.
+
+## Steps
+
+Copy these into the todolist before starting. A step you skip stays in
+the list with `skip: <reason>`.
+
+1. List checks; identify the failing one and whether base is already red.
+2. Read the failing step's logs; extract the first real error.
+3. Reproduce locally with the same command and versions.
+4. Fix the root cause with the smallest focused change.
+5. Rerun the exact failing command locally; show it green.
+6. Push, watch the check, report the observed result.

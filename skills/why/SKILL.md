@@ -41,3 +41,16 @@ an answer you can act on.
    Name which, and why.
 
 Answer in the language the user asked in.
+
+## Steps
+
+Copy these into the todolist before starting. A step you skip stays in
+the list with `skip: <reason>`.
+
+1. Frame the question and the decision it unlocks, in one sentence each.
+2. Trace the code path entry to exit; cite file and line for each claim.
+3. Trace history: git log/blame on the load-bearing lines; find the
+   original problem the code solved.
+4. Check edges: callers, what breaks if it changes, tests pinning behavior.
+5. Separate fact, inference, unknown. Name what you could not verify.
+6. Stop when the decision is unblocked; name the next step and its owner.
