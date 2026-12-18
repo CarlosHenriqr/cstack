@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "my-skills",
+      "name": "cstack",
       "source": {
         "source": "local",
         "path": "./"

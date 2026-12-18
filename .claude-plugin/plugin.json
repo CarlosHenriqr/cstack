@@ -1,11 +1,17 @@
 {
-  "name": "my-skills",
-  "version": "0.1.0",
-  "description": "Personal coding-agent skills by Carlos Henrique Ramos, from workflows he actually uses. Written in English, answers in your language.",
+  "name": "cstack",
+  "version": "0.2.0",
+  "description": "cstack \u2014 Carlos Henrique Ramos's coding-agent plugin: his working mode, principles, and playbooks compiled from workflows he actually uses. Written in English, answers in your language.",
   "author": {
     "name": "Carlos Henrique Ramos"
   },
   "homepage": "https://github.com/CarlosHenriqr/my-skills",
   "repository": "https://github.com/CarlosHenriqr/my-skills",
-  "keywords": ["agent-skills", "codex", "claude-code", "ai-agents", "skills"]
+  "keywords": [
+    "agent-skills",
+    "codex",
+    "claude-code",
+    "ai-agents",
+    "skills"
+  ]
 }

@@ -1,7 +1,8 @@
-# my-skills
+# cstack
 
-Personal coding-agent skills by Carlos Henrique Ramos — how I work, packaged
-as reusable instructions.
+cstack is my coding-agent plugin — how I work, packaged as a working
+mode, principles, and playbooks compiled from workflows I actually use.
+Installable in Codex and Claude Code; each skill also works on its own.
 
 Inspired by Lauren Tan's (@poteto) pstack and Yudi Ganeko's ganeko-skills,
 but written from my own routine: junior developer working with PHP and
@@ -23,6 +24,7 @@ Skills are written in English; each one answers in the language you ask in.
 
 | Skill | What it does |
 | --- | --- |
+| [`cstack-mode`](skills/cstack-mode/SKILL.md) | The entry point: classifies the task, routes it to the right playbook, applies the principles |
 | [`document-delivery`](skills/document-delivery/SKILL.md) | Documents a delivery: short PR description and full Jira card documentation, from evidence |
 
 ## Install
@@ -56,17 +58,17 @@ cp -r my-skills/skills/document-delivery ~/.claude/skills/
 
 ```bash
 codex plugin marketplace add CarlosHenriqr/my-skills
-codex plugin add my-skills@carloshenriqr
+codex plugin add cstack@carloshenriqr
 ```
 
 **Claude Code plugin** — install the whole repo as one plugin:
 
 ```
 /plugin marketplace add CarlosHenriqr/my-skills
-/plugin install my-skills@carloshenriqr
+/plugin install cstack@carloshenriqr
 ```
 
-Skills then appear namespaced, e.g. `/my-skills:document-delivery`.
+Skills then appear namespaced, e.g. `/cstack:document-delivery`.
 
 ## How this repo evolves
 
