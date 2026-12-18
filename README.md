@@ -28,15 +28,29 @@ Skills are written in English; each one answers in the language you ask in.
 ## Install
 
 Each skill is a folder with a `SKILL.md` (frontmatter `name` + `description`,
-then instructions). For Claude Code, copy or symlink a skill folder into
-`~/.claude/skills/`:
+then instructions), following the open Agent Skills format — the same folder
+works in Codex and Claude Code. Install one or all; each works on its own.
+
+**Codex** — personal skills live in `~/.agents/skills/`:
 
 ```bash
 git clone https://github.com/CarlosHenriqr/my-skills.git
-cp -r my-skills/skills/document-delivery ~/.claude/skills/
+mkdir -p ~/.agents/skills
+cp -r my-skills/skills/document-delivery ~/.agents/skills/
 ```
 
-Install one or all — each works on its own.
+Or symlink instead of copying, so pulling the repo updates your skills:
+
+```bash
+ln -s "$PWD/my-skills/skills/document-delivery" ~/.agents/skills/
+```
+
+**Claude Code** — personal skills live in `~/.claude/skills/`:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -r my-skills/skills/document-delivery ~/.claude/skills/
+```
 
 ## How this repo evolves
 
