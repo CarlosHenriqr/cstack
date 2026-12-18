@@ -48,3 +48,25 @@ First, triage by complexity and size — the route depends on it:
    repeated failure turned into a rule.
 
 Answer in the language the user asked in.
+
+## Triggers
+
+Rules that fire inside any task, whichever playbook owns it:
+
+- **First message** — restate the goal and the smallest change that meets
+  it, then proceed.
+- **A fork you could settle by running something** — prototype or measure
+  it instead of asking.
+- **Before commit** — `unslop` pass. **Before review** — read your own
+  diff like a reviewer.
+- **Prose and docs** — short declarative sentences; PR descriptions and
+  card docs go through `document-delivery`.
+- **A number you measured** — say what limits it and what else it could
+  have measured before reporting it.
+- **A defect found mid-task** — severity decides its artifact: correctness
+  gaps get tracked, cosmetics can ride along in the doc.
+- **Irreversible writes** — force-push to shared branches, deploys, data
+  deletion, messages to customers: always pause and ask. Reversible work
+  proceeds without asking.
+- **No is an acceptable answer** — push back with real judgment when scope
+  does not earn its place. Candor over agreement.
