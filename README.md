@@ -26,6 +26,8 @@ Skills are written in English; each one answers in the language you ask in.
 | --- | --- |
 | [`cstack-mode`](skills/cstack-mode/SKILL.md) | The entry point: classifies the task, routes it to the right playbook, applies the principles |
 | [`why`](skills/why/SKILL.md) | Understand before touching: read-only investigation of why something exists and how it works, with evidence |
+| [`arena`](skills/arena/SKILL.md) | Parallel candidates, judged, best parts grafted |
+| [`setup-cstack`](skills/setup-cstack/SKILL.md) | Configure models per role in cstack-models.md |
 | [`architect`](skills/architect/SKILL.md) | Design before coding: smallest viable shape, options with trade-offs, approval before implementing |
 | [`unslop`](skills/unslop/SKILL.md) | Cleanup pass: shrink and simplify a diff without changing behavior |
 | [`document-delivery`](skills/document-delivery/SKILL.md) | Documents a delivery: short PR description and full Jira card documentation, from evidence |

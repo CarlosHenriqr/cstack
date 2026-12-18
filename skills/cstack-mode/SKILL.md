@@ -37,6 +37,7 @@ First, triage by complexity and size — the route depends on it:
 | What did reviewers say, comentários do PR | `get-pr-comments` |
 | Prepare a PR for review, prepara o PR | `make-pr-easy-to-review` |
 | Needs understanding before code | `why` — read-only investigation, evidence cited, then design |
+| Contested design, several approaches worth trying | `arena` |
 | Needs design before code | `architect` — options, trade-offs, smallest viable shape, approval before implementing |
 | Cleanup after implementing | `unslop` — shrink and simplify the diff without changing behavior |
 | Anything else | Work under the principles; if the workflow repeats, propose a new playbook instead of improvising silently |
@@ -74,3 +75,15 @@ Rules that fire inside any task, whichever playbook owns it:
   proceeds without asking.
 - **No is an acceptable answer** — push back with real judgment when scope
   does not earn its place. Candor over agreement.
+
+## Delegation and models
+
+- When delegating to subagents, read `cstack-models.md` (repo root, then
+  home) if it exists: each playbook's role line names the model and
+  optional effort. Missing file or line means inherit the session model.
+- Roles: feature, bug-fix, judgment, prose, mechanical, verification,
+  arena (a panel list). `setup-cstack` writes the file.
+- You own every subagent's work: review the diff, run the proof, write
+  your own summary. A second opinion is the same brief on another model.
+- Fresh subagents by default; reuse one only when its state is costly to
+  move and it did not write the change under review.

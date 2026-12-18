@@ -1,0 +1,37 @@
+---
+name: arena
+description: Run N parallel candidates at the same task, pick the strongest base, and graft the best parts of the others into it. Use for contested designs, tricky implementations, or when the user says "arena", "joga na arena", "várias abordagens", "bakeoff".
+---
+
+# Arena
+
+One attempt is a guess. Several independent attempts, judged, are evidence.
+
+## Principles
+
+- **Independent candidates.** Each candidate gets the same brief and does
+  not see the others' work. Shared context kills the diversity you paid for.
+- **Diversity on purpose.** Vary model, approach angle, or constraints per
+  candidate (see `cstack-models.md` for the arena panel). Identical
+  candidates waste the run.
+- **Judge on criteria set before the run.** Correctness, simplicity, diff
+  size, fit with the codebase. Deciding criteria after seeing results is
+  rationalization.
+- **Graft, don't average.** Pick one base; transplant the strongest parts
+  of the losers. A merged compromise of everything is worse than each.
+- **Cost is real.** Arena burns multiples of a normal run. Use it when the
+  decision is contested or expensive to reverse, not for routine work.
+
+## Workflow
+
+1. Write the brief once: goal, constraints, done criteria, judging criteria.
+2. Spawn candidates in parallel, isolated (own branch/worktree when code).
+3. Run each candidate's proof: tests, reproduction, diff stats.
+4. Judge against the criteria; name the base and why.
+5. Graft the best parts of the others; re-verify the combined result.
+6. Report: winner, what was grafted, what was rejected and why, total cost.
+
+## Output
+
+The chosen result with proof it works, a short scorecard of candidates,
+and the grafts applied. Answer in the user's language.
