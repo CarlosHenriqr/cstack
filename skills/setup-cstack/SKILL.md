@@ -19,6 +19,13 @@ Re-running updates it; the file is an override layer, not a requirement
 - **Inherit is valid.** `inherit` runs the role on the session model;
   effort rides along as `model @level` (low/medium/high/xhigh) where
   the runtime supports it.
+- **Presets are a starting point, not the ceiling.** Accept-as-is
+  and quick presets (pin heavy roles, pin mechanical roles) are
+  shortcuts; configuring every role is always an explicit option
+  beside them, never something the user must reach through free
+  text. (Real-use catch: the maintainer had a full per-role map in
+  mind, the prompt offered only presets, and the map went in
+  through "type something else".)
 - **Portable is a scope.** One `~/cstack-models.md` can serve both
   Codex and Claude Code: `inherit` on every role, effort levels kept,
   roles run on each host's session model. Model slugs are host-bound
@@ -44,9 +51,15 @@ Re-running updates it; the file is an override layer, not a requirement
    from the defaults in `cstack-models.example.md`.
 4. **Map and confirm** — show every role with its current model,
    marking any whose model is not in the detected set as needing a
-   choice. Ask accept-as-is or change specific roles, offering
-   detected models as options. Prefer structured choices over free
-   text.
+   choice. Offer structured choices: accept as-is, any quick
+   presets that fit, and always **configure every role** — the
+   custom full map. When the user picks the full map, walk every
+   role (panel roles included, list length sets the count) and ask
+   model and effort per role from the detected set, or accept a
+   complete map pasted at once and validate it whole. Write model
+   names exactly as detected — when the runtime detects aliases
+   (e.g. `opus`, `sonnet`, `haiku`), write the alias, not a full
+   model ID it resolves to.
 5. **Validate** — every model written must be in the detected set or
    `inherit`. An unavailable choice stops the setup and asks again.
 6. **Write the file** — to the same place step 3 loaded it from; on

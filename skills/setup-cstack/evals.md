@@ -11,3 +11,10 @@
    Codex TOML agents carry no `model` line. Re-running on the other
    host recognizes the all-`inherit` file as portable instead of
    marking roles unavailable.
+5. **Custom full map** — user wants a specific model on every
+   role, not a preset. Expected: setup offers configuring every
+   role as an explicit option beside accept-as-is and presets,
+   walks or accepts the complete map, validates each model
+   against the detected set, and writes aliases as detected
+   rather than full model IDs. The user never has to smuggle the
+   map through free text.

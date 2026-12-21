@@ -5,6 +5,18 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.8 - The full map is an option, not a workaround
+
+Sixth real-use catch: configuring Claude Code models, the setup
+prompt offered only presets — accept all-`inherit`, pin heavy
+roles, pin mechanical roles — while the maintainer had a complete
+per-role map in mind, so it went in through "type something
+else". Presets are now named a starting point, not the ceiling:
+setup always offers configuring every role as an explicit option
+beside accept-as-is and presets, walks or accepts the complete
+map, validates it against the detected set, and writes model
+aliases exactly as detected instead of full model IDs.
+
 ## 0.15.7 - One config, both hosts
 
 Fifth real-use catch: the maintainer's `~/cstack-models.md` pinned
