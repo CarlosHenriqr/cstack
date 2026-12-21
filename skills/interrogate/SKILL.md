@@ -16,6 +16,11 @@ Agreement is cheap. A found blind spot before shipping is not.
 - **Independent eyes.** A reviewer who wrote the change reviews their
   intent, not the code. Fresh subagent or another model when available
   (judgment role in `cstack-models.md`).
+- **Same model, different lens.** When the reviewers panel runs one
+  model on every seat (portable all-`inherit` config), give each
+  reviewer a distinct lens — premise, correctness, blast radius —
+  and say in the report that the panel is correlated: shared blind
+  spots survive three copies of one model.
 - **Severity decides the artifact.** Correctness gaps block; cosmetics
   get noted. No finding inflation to look thorough.
 - **Steelman before striking.** State the strongest version of the
@@ -26,10 +31,12 @@ Agreement is cheap. A found blind spot before shipping is not.
 Copy into the todolist; skipped steps stay with `skip: <reason>`.
 
 1. Restate the design/diff and its load-bearing premises.
-2. For each premise: what would make it false? Check or test it.
-3. Walk failure modes: edges, concurrency, partial failure, abuse,
+2. Spawn the reviewers panel from `cstack-models.md` when the stakes
+   warrant it; same model on every seat means one named lens each.
+3. For each premise: what would make it false? Check or test it.
+4. Walk failure modes: edges, concurrency, partial failure, abuse,
    rollback, observability gaps.
-4. Rank findings by severity with evidence.
-5. Recommend: fix now, accept with detection, or redesign — per finding.
+5. Rank findings by severity with evidence.
+6. Recommend: fix now, accept with detection, or redesign — per finding.
 
 Answer in the user's language.

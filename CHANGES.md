@@ -5,6 +5,20 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.7 - One config, both hosts
+
+Fifth real-use catch: the maintainer's `~/cstack-models.md` pinned
+GPT slugs from Codex; using cstack in Claude Code meant rewriting
+every role to `inherit` by hand, because setup only knew how to
+tune one host. Setup now asks the scope first — one host, or
+portable across Codex and Claude Code (`inherit` everywhere, effort
+levels kept, slug validation skipped, Codex TOML agents without a
+`model` line) — and recognizes an all-`inherit` file as portable
+instead of unavailable. Portable panels run one model on every
+seat, so arena now mandates a named angle per seat and interrogate
+a named lens per reviewer, with the panel declared correlated in
+the report.
+
 ## 0.15.6 - The 1.0 contract
 
 The 1.0 criterion is accepted and written down in

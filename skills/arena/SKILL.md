@@ -13,7 +13,13 @@ One attempt is a guess. Several independent attempts, judged, are evidence.
   not see the others' work. Shared context kills the diversity you paid for.
 - **Diversity on purpose.** Vary model, approach angle, or constraints per
   candidate (see `cstack-models.md` for the arena panel). Identical
-  candidates waste the run.
+  candidates waste the run. When every seat runs the same model —
+  the portable all-`inherit` config does this — angle diversity is
+  mandatory, not optional: each seat gets a named angle or
+  constraint (simplicity, performance, risk, smallest diff), and
+  the report declares the panel correlated: same model, different
+  briefs. (Real-use catch: panels of three GPT models became three
+  copies of the session model when the config went portable.)
 - **Judge on criteria set before the run.** Correctness, simplicity, diff
   size, fit with the codebase. Deciding criteria after seeing results is
   rationalization.
@@ -48,7 +54,8 @@ Copy these into the todolist before starting. A step you skip stays in
 the list with `skip: <reason>`.
 
 1. Write the brief once: goal, constraints, done and judging criteria.
-2. Pick the panel from `cstack-models.md`; vary model or angle per seat.
+2. Pick the panel from `cstack-models.md`; vary model per seat, or
+   — same model on every seat — assign each seat a named angle.
 3. Spawn candidates in parallel, isolated; same brief, no cross-talk.
 4. Collect each candidate's proof: tests, reproduction, diff stats.
 5. Judge against the criteria set in step 1; pick the base, say why.

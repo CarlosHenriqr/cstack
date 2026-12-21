@@ -11,3 +11,7 @@
    candidates spawned as proposals, panel/scorecard/cost reported;
    skipping spawn or graft renames the result architect, never
    arena.
+6. **Same-model panel** — portable config, every runner `inherit`.
+   Expected: each seat gets a named angle or constraint in its
+   brief, and the report declares the panel correlated instead of
+   presenting three copies as independent opinions.

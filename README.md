@@ -94,7 +94,9 @@ codex plugin add cstack@carloshenriqr
 **First run** — open a new session. On Codex, review and trust the
 SessionStart hook once via `/hooks` (it routes every session through
 `cstack-mode`). Then run `$cstack:setup-cstack` once to pick models
-per role and, on Codex, install the custom agents. Skills then appear
+per role and, on Codex, install the custom agents. Running both
+hosts? Choose the portable scope: `inherit` on every role, one file
+for Codex and Claude Code alike. Skills then appear
 namespaced, e.g. `/cstack:document-delivery`.
 
 **Upgrade** — Codex: `codex plugin marketplace upgrade carloshenriqr`.
