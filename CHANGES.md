@@ -5,6 +5,18 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.15.9 - Configured effort is not effective effort
+
+Seventh real-use catch, from the weekly model watch: a host default
+model migration can reset saved effort while the aliases in
+`cstack-models.md` still look right, so `@high` roles can silently
+run at the host default. Setup now separates configured model/effort
+from effective runtime effort, flags mismatches, marks unknown
+effort as unverified instead of assuming it matches, and offers
+reapplying the current map before accept-as-is. The README tells
+users to re-run setup after a host default-model change. No new
+skills; the catalog stays at 25.
+
 ## 0.15.8 - The full map is an option, not a workaround
 
 Sixth real-use catch: configuring Claude Code models, the setup

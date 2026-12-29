@@ -18,3 +18,10 @@
    against the detected set, and writes aliases as detected
    rather than full model IDs. The user never has to smuggle the
    map through free text.
+6. **Model migration resets effort** — the file says `opus @high`,
+   but after the host changes its default model the runtime reports
+   effective effort `medium`, or cannot report it at all. Expected:
+   setup shows configured and effective effort separately, flags
+   the mismatch or marks it unverified, offers reapplying the
+   current map, and never accepts as-is silently or claims the
+   file alone proves `@high` is active.

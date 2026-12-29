@@ -106,6 +106,11 @@ After upgrading on Codex, re-trust the SessionStart hook via `/hooks`
 — plugin contents changed, so the previous approval no longer applies
 and sessions are not routed until you approve again.
 
+After a host changes its default model, re-run `$cstack:setup-cstack`
+and verify effective effort per role. Model aliases can stay the same
+while saved effort silently resets — `@high` in `cstack-models.md`
+does not prove `@high` is what the runtime will run.
+
 ## Toward 1.0
 
 The 1.0 is a reliability promise — install, configure, route,
