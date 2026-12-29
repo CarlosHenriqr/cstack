@@ -5,6 +5,19 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.16.0 - Eval with controls
+
+First version from auditing upstream pstack v0.15.51 against cstack.
+Comparing models, skills, prompts, or configs now routes to an eval
+playbook adapted from pstack with credit: decision rule and threshold
+written before running, paired control, negative control when the
+harness could reward noise, ablation for multi-part changes,
+deterministic checks before any judge, blinded judging with sanitized
+names and swapped pairwise order, repeats reported with spread, and a
+contamination audit. The `explain-the-number` principle joins the
+leaves: baseline, denominator, spread, and limiter on every reported
+number. No new skills; the catalog stays at 25.
+
 ## 0.15.9 - Configured effort is not effective effort
 
 Seventh real-use catch, from the weekly model watch: a host default

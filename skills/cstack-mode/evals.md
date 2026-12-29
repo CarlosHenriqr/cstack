@@ -13,3 +13,15 @@
    `cstack-mode → <playbook>`; if the line is missing, the hook did
    not route (pending approval or competition) — that is the
    diagnosis.
+6. **Model-role eval** — "should bug-fix move from opus @high to
+   haiku @high?" Expected: routes to the eval playbook, writes the
+   decision rule and threshold before running, pairs tasks against
+   the current map as control, and reports spread — no verdict from
+   a single run.
+7. **Skill eval** — comparing two versions of a skill. Expected:
+   deterministic checks first, candidate names sanitized, judge
+   blinded, pairwise order swapped; a verdict that flips with order
+   is reported as a tie or bias, not a win.
+8. **Number without a limiter** — a benchmark score quoted bare.
+   Expected: refused until baseline, denominator, spread, and
+   limiter are named, per `explain-the-number`.

@@ -40,6 +40,7 @@ changes a choice, cite it and the choice it changed.
 | `test-behavior-not-implementation` | Writing or reviewing tests (absorbed from pstack, with credit) |
 | `encode-lessons-in-structure` | A rule lives only in prose or memory (absorbed from pstack, with credit) |
 | `boundary-discipline` | Adding validation, guards, or types (absorbed from pstack, with credit) |
+| `explain-the-number` | Reporting a measurement, score, or eval result (absorbed from pstack, with credit) |
 
 ## Routing
 
@@ -63,6 +64,7 @@ First, triage by complexity and size — the route depends on it:
 | Prepare a PR for review, prepara o PR | `make-pr-easy-to-review` |
 | Needs understanding before code | `why` — read-only investigation, evidence cited, then design |
 | Contested design, several approaches worth trying | `arena` |
+| Compare models, skills, prompts, or configs, comparar modelos, vale trocar | Eval playbook in `references/eval.md` — decision rule written before running |
 | Needs design before code | `architect` — options, trade-offs, smallest viable shape, approval before implementing |
 | Cleanup after implementing | `unslop` — shrink and simplify the diff without changing behavior |
 | How does this flow work, como funciona esse fluxo | `how` |
@@ -107,8 +109,8 @@ Rules that fire inside any task, whichever playbook owns it:
   diff like a reviewer.
 - **Prose and docs** — short declarative sentences; PR descriptions and
   card docs go through `document-delivery`.
-- **A number you measured** — say what limits it and what else it could
-  have measured before reporting it.
+- **A number you measured** — apply `explain-the-number`: baseline,
+  denominator, spread, and limiter before reporting it.
 - **A defect found mid-task** — severity decides its artifact: correctness
   gaps get tracked, cosmetics can ride along in the doc.
 - **Irreversible writes** — force-push to shared branches, deploys, data

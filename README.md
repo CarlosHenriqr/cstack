@@ -24,7 +24,7 @@ Skills are written in English; each one answers in the language you ask in.
 
 | Skill | What it does |
 | --- | --- |
-| [`cstack-mode`](skills/cstack-mode/SKILL.md) | The entry point: classifies the task, routes it to the right playbook, applies the principles |
+| [`cstack-mode`](skills/cstack-mode/SKILL.md) | The entry point: classifies the task, routes it to the right playbook, applies the principles, and carries the eval playbook for comparing models, skills, and prompts |
 | [`why`](skills/why/SKILL.md) | Understand before touching: read-only investigation of why something exists and how it works, with evidence |
 | [`arena`](skills/arena/SKILL.md) | Parallel candidates, judged, best parts grafted |
 | [`setup-cstack`](skills/setup-cstack/SKILL.md) | Configure models per role in cstack-models.md |
