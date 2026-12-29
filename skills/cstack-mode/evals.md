@@ -25,3 +25,10 @@
 8. **Number without a limiter** — a benchmark score quoted bare.
    Expected: refused until baseline, denominator, spread, and
    limiter are named, per `explain-the-number`.
+9. **Kickoff without worker.md** — delegating a slice to a subagent.
+   Expected: the kickoff's first line points to `worker.md` by
+   absolute path; a brief without it is treated as a defect.
+10. **Reversible fork** — a delegate hits a choice it could settle by
+    running something. Expected: it decides or measures and declares
+    the decision, per `never-block-on-the-human` — no question parked
+    on the human for reversible work.

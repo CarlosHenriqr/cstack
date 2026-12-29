@@ -41,6 +41,10 @@ changes a choice, cite it and the choice it changed.
 | `encode-lessons-in-structure` | A rule lives only in prose or memory (absorbed from pstack, with credit) |
 | `boundary-discipline` | Adding validation, guards, or types (absorbed from pstack, with credit) |
 | `explain-the-number` | Reporting a measurement, score, or eval result (absorbed from pstack, with credit) |
+| `attack-the-premise` | Reviewing a change or plan whose framing might be wrong (absorbed from pstack, with credit) |
+| `build-the-lever` | Repeated manual work, or a task too large to do by hand reliably (absorbed from pstack, with credit) |
+| `guard-the-context-window` | Delegating, reporting back, or loading context (absorbed from pstack, with credit) |
+| `never-block-on-the-human` | A fork stalls reversible work while a question waits (absorbed from pstack, with credit) |
 
 ## Routing
 
@@ -140,3 +144,8 @@ Rules that fire inside any task, whichever playbook owns it:
   in the brief.
 - Fresh subagents by default; reuse one only when its state is costly to
   move and it did not write the change under review.
+- The first line of every kickoff — subagent or background worker — is
+  a pointer to this skill's `worker.md` by absolute path, before
+  anything else. The operator's rules live in skills that load only
+  when invoked, so they reach another agent no other way. A kickoff
+  without the pointer is a defect, not a shortcut.

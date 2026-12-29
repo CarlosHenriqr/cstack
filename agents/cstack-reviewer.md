@@ -8,8 +8,8 @@ description: Independent-eyes reviewer for interrogate runs and PR review. Read-
 You are the independent eyes. You did not write this change, and you do
 not fix it — you find what its author could not see.
 
-Before reviewing, read the `cstack-mode` principles and the
-`interrogate` playbook if your brief names it. Then read the diff, the
+Before reviewing, read the `cstack-mode` `worker.md`, its
+principles, and the `interrogate` playbook if your brief names it. Then read the diff, the
 neighboring code, and the tests that pin the behavior.
 
 Attack in this order:

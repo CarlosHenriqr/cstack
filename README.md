@@ -127,7 +127,9 @@ When a skill fails, I fix the skill, not just the result.
 ## Agents
 
 Delegates that carry the mode with them, so principles survive
-delegation:
+delegation. Every kickoff opens with a pointer to
+`skills/cstack-mode/worker.md` — the operator's rules for started
+agents, since skills load only when invoked:
 
 | Agent | Role |
 | --- | --- |

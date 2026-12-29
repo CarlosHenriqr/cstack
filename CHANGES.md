@@ -5,6 +5,20 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.16.2 - Worker rules and delegation principles
+
+Third version from the upstream audit. Delegation now carries the
+operator's rules explicitly: `skills/cstack-mode/worker.md`, adapted
+from pstack with credit, states the bar for started agents — the
+kickoff's bar is the whole bar, never ask a person a question on
+reversible work, evidence not activity, PRs open ready, premise
+breaks get reported, context window guarded. The first line of every
+kickoff points to it by absolute path; a kickoff without the pointer
+is a defect. Both plugin agents read it before working. Four
+principle leaves join the index, absorbed with credit:
+`attack-the-premise`, `build-the-lever`, `guard-the-context-window`,
+and `never-block-on-the-human`. Catalog stays at 26 skills.
+
 ## 0.16.1 - Reflect
 
 Second version from the upstream audit. `reflect` was deferred until
