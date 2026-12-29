@@ -71,6 +71,7 @@ First, triage by complexity and size — the route depends on it:
 | Teach me, me ensina, studying a concept | `teach` |
 | Docs, README, RFC writing | `technical-writing` |
 | What did I get done, resumo da semana | `what-did-i-get-done` |
+| What did we learn, o que aprendemos nessa sessão, vira regra | `reflect` — mine the session, propose rules, approval before editing |
 | Merge conflict, conflito de merge | `fix-merge-conflicts` |
 | Writing or reviewing TypeScript | `typescript-best-practices` |
 | Anything else | Work under the principles; if the workflow repeats, propose a new playbook instead of improvising silently |

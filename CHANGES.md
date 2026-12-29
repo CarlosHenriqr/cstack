@@ -5,6 +5,19 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.16.1 - Reflect
+
+Second version from the upstream audit. `reflect` was deferred until
+real sessions existed to feed it; they do now — v0.15.7 through
+v0.16.0 all came from real use. The new skill, adapted from pstack
+with credit, mines the current session for corrections and repeated
+failures, keeps only findings that will still hold in six months and
+would change future behavior, routes each to the skill the session
+used or to a check that can enforce it, and presents Accepted,
+Rejected, and Backlog lists. It never edits a plugin cache and never
+publishes on its own; approval comes first. Catalog 25 to 26 skills.
+`automate-me` stays out: cstack-mode is already the mode.
+
 ## 0.16.0 - Eval with controls
 
 First version from auditing upstream pstack v0.15.51 against cstack.
