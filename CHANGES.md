@@ -5,6 +5,19 @@ newest first. Every version bump adds its entry here in the same commit:
 what changed, in behavior terms, and why. Entries describe what a user
 of the plugin would notice, not the commit list.
 
+## 0.16.3 - No prose, scaled
+
+Fourth version from the upstream audit. `no-prose`, adapted from
+pstack with credit and scaled to this catalog: audit agent-facing
+markdown claim by claim, encode enforceable rules in types, lints,
+tests, hooks, or invariants with proof the check fails, delete dead
+and duplicated prose, and shrink always-loaded files hardest.
+Operational guardrails nothing can enforce stay, shortened to the
+rule. Blinded ablation of surviving prose runs only when the
+survivor is large enough to justify the eval cost, under the v0.16.0
+eval playbook with a pre-registered pruning rule — no ceremony for
+small files. Invocation-only. Catalog 26 to 27 skills.
+
 ## 0.16.2 - Worker rules and delegation principles
 
 Third version from the upstream audit. Delegation now carries the

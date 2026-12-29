@@ -41,6 +41,7 @@ Skills are written in English; each one answers in the language you ask in.
 | [`technical-writing`](skills/technical-writing/SKILL.md) | Docs and READMEs that get read |
 | [`what-did-i-get-done`](skills/what-did-i-get-done/SKILL.md) | Period summary from evidence, by outcome |
 | [`reflect`](skills/reflect/SKILL.md) | Mine the session for lessons, route each to its owner, approval before editing |
+| [`no-prose`](skills/no-prose/SKILL.md) | Audit agent-facing markdown claim by claim: encode rules in checks, delete dead prose |
 | [`fix-merge-conflicts`](skills/fix-merge-conflicts/SKILL.md) | Resolve conflicts by intent, prove with tests |
 | [`typescript-best-practices`](skills/typescript-best-practices/SKILL.md) | The TS rules actually enforced here |
 | [`architect`](skills/architect/SKILL.md) | Design before coding: smallest viable shape, options with trade-offs, approval before implementing |
