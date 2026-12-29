@@ -61,35 +61,35 @@ works in Codex and Claude Code. Install one or all; each works on its own.
 **Codex** — personal skills live in `~/.agents/skills/`:
 
 ```bash
-git clone https://github.com/CarlosHenriqr/my-skills.git
+git clone https://github.com/CarlosHenriqr/cstack.git
 mkdir -p ~/.agents/skills
-cp -r my-skills/skills/document-delivery ~/.agents/skills/
+cp -r cstack/skills/document-delivery ~/.agents/skills/
 ```
 
 Or symlink instead of copying, so pulling the repo updates your skills:
 
 ```bash
-ln -s "$PWD/my-skills/skills/document-delivery" ~/.agents/skills/
+ln -s "$PWD/cstack/skills/document-delivery" ~/.agents/skills/
 ```
 
 **Claude Code** — personal skills live in `~/.claude/skills/`:
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -r my-skills/skills/document-delivery ~/.claude/skills/
+cp -r cstack/skills/document-delivery ~/.claude/skills/
 ```
 
 **Codex plugin** — install the whole repo as one plugin:
 
 ```bash
-codex plugin marketplace add CarlosHenriqr/my-skills
+codex plugin marketplace add CarlosHenriqr/cstack
 codex plugin add cstack@carloshenriqr
 ```
 
 **Claude Code plugin** — install the whole repo as one plugin:
 
 ```
-/plugin marketplace add CarlosHenriqr/my-skills
+/plugin marketplace add CarlosHenriqr/cstack
 /plugin install cstack@carloshenriqr
 ```
 

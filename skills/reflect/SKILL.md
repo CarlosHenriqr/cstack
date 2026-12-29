@@ -42,7 +42,7 @@ Copy into the todolist; skipped steps stay with `skip: <reason>`.
 3. **Route each finding** — name its destination explicitly: the skill
    used in this session, a principle leaf, an invariant or test, the
    project's instruction file, or the user's model config. State the
-   host when it matters: a cstack skill change lands in the my-skills
+   host when it matters: a cstack skill change lands in the cstack
    source repo and reaches Codex and Claude Code on the next plugin
    update; a personal skill lands in `~/.agents/skills/` for Codex or
    `~/.claude/skills/` for Claude Code.
